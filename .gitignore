@@ -99,3 +99,4 @@ ENV/
 
 .direnv/
 .venv/
+algsimp_logs/

@@ -25,7 +25,8 @@
           source .venv/bin/activate
 
           pip install --upgrade pip
-          pip install tensorflow==2.20.0 tf-keras==2.20.1
+          pip install tensorflow==2.21.0 tf-keras==2.21.0 tensorflow-text==2.21.1
+          pip install -r official/requirements.txt
         '';
       };
     };
