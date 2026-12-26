@@ -128,12 +128,17 @@ python run_logging.py bert/sentence_prediction --config_file official/projects/e
 python run_logging.py bert/sentence_prediction --config_file official/projects/edgetpu/nlp/experiments/downstream_tasks/mobilebert_edgetpu_s.yaml --config_file official/projects/edgetpu/nlp/experiments/downstream_tasks/glue_mnli.yaml
 python run_logging.py bert/sentence_prediction --config_file official/projects/edgetpu/nlp/experiments/downstream_tasks/mobilebert_edgetpu_xs.yaml --config_file official/projects/edgetpu/nlp/experiments/downstream_tasks/glue_mnli.yaml
 python run_logging.py bert/sentence_prediction --config_file official/projects/edgetpu/nlp/experiments/downstream_tasks/mobilebert_edgetpu_xxs.yaml --config_file official/projects/edgetpu/nlp/experiments/downstream_tasks/glue_mnli.yaml
+python run_logging.py rcnn_maxvit_coco --config_file official/projects/maxvit/configs/experiments/coco_maxvitb_i640_crcnn.yaml
+python run_logging.py rcnn_maxvit_coco --config_file official/projects/maxvit/configs/experiments/coco_maxvitb_i896_crcnn.yaml
 python run_logging.py rcnn_maxvit_coco --config_file official/projects/maxvit/configs/experiments/coco_maxvits_i896_crcnn.yaml
 python run_logging.py rcnn_maxvit_coco --config_file official/projects/maxvit/configs/experiments/coco_maxvitt_i640_crcnn.yaml
+python run_logging.py rcnn_maxvit_coco --config_file official/projects/maxvit/configs/experiments/coco_maxvitxl_i896_crcnn.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/finetune_maxvitb_imagenet_i384.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/finetune_maxvitb_imagenet_i512.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/finetune_maxvitl_imagenet_i384.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/finetune_maxvitl_imagenet_i512.yaml
+python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/finetune_maxvitxl_imagenet_i384.yaml
+python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/finetune_maxvitxl_imagenet_i512.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/maxvit_base_imagenet.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/maxvit_base_imagenet_gpu.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/maxvit_large_imagenet.yaml
@@ -141,6 +146,8 @@ python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/con
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/maxvit_small_imagenet.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/maxvit_small_imagenet_gpu.yaml
 python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/maxvit_tiny_imagenet.yaml
+python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/maxvit_xlarge_imagenet.yaml
+python run_logging.py maxvit_imagenet --config_file official/projects/maxvit/configs/experiments/maxvit_xlarge_imagenet_gpu.yaml
 python run_logging.py retinanet_maxvit_coco --config_file official/projects/maxvit/configs/experiments/retinanet_maxvit_base_coco_i1280_tpu.yaml
 python run_logging.py retinanet_maxvit_coco --config_file official/projects/maxvit/configs/experiments/retinanet_maxvit_base_coco_i640_tpu.yaml
 python run_logging.py maxvit_seg_coco --config_file official/projects/maxvit/configs/experiments/seg_coco_maxvits_i640.yaml
@@ -206,6 +213,7 @@ python run_logging.py scaled_yolo --config_file official/projects/yolo/configs/e
 python run_logging.py scaled_yolo --config_file official/projects/yolo/configs/experiments/scaled-yolo/detection/yolo_l_p5_896_tpu.yaml
 python run_logging.py scaled_yolo --config_file official/projects/yolo/configs/experiments/scaled-yolo/detection/yolo_l_p6_1280_gpu.yaml
 python run_logging.py scaled_yolo --config_file official/projects/yolo/configs/experiments/scaled-yolo/detection/yolo_l_p6_1280_tpu.yaml
+python run_logging.py scaled_yolo --config_file official/projects/yolo/configs/experiments/scaled-yolo/detection/yolo_l_p7_1536_tpu.yaml
 python run_logging.py scaled_yolo --config_file official/projects/yolo/configs/experiments/scaled-yolo/tpu/640.yaml
 python run_logging.py scaled_yolo --config_file official/projects/yolo/configs/experiments/yolov4/detection/scaled_yolov4_1280_gpu.yaml
 python run_logging.py yolo_darknet --config_file official/projects/yolo/configs/experiments/yolov4/detection/yolov4_512_tpu.yaml
@@ -338,6 +346,7 @@ python run_logging.py vit_imagenet_pretrain --model_id vit-b16
 python run_logging.py vit_imagenet_pretrain --model_id vit-b32
 python run_logging.py vit_imagenet_pretrain --model_id vit-l16
 python run_logging.py vit_imagenet_pretrain --model_id vit-l32
+python run_logging.py vit_imagenet_pretrain --model_id vit-e14
 python run_logging.py video_classification_kinetics400 --model_id 50
 python run_logging.py video_classification_kinetics400 --config_file official/vision/configs/experiments/video_classification/k400_resnet3drs_50_tpu.yaml --model_id 50
 python run_logging.py video_classification_kinetics400 --config_file official/vision/configs/experiments/video_classification/k400_resnet3drs_50_tpu.yaml --model_id 101
@@ -358,6 +367,7 @@ python run_logging.py maxvit_imagenet --model_id maxvit-tiny
 python run_logging.py maxvit_imagenet --model_id maxvit-small
 python run_logging.py maxvit_imagenet --model_id maxvit-base
 python run_logging.py maxvit_imagenet --model_id maxvit-large
+python run_logging.py maxvit_imagenet --model_id maxvit-xlarge
 python run_logging.py darknet_classification --config_file official/projects/yolo/configs/experiments/darknet/darknet53.yaml --model_id darknet53
 python run_logging.py coco_yolov7 --model_id yolov7-nano
 python run_logging.py coco_yolov7 --model_id yolov7-tiny
