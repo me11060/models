@@ -41,8 +41,6 @@ python run_logging.py maxvit_seg_coco
 python run_logging.py mosaic_mnv35_cityscapes
 python run_logging.py mosaic_mnv35_cityscapes_qat
 python run_logging.py movinet_kinetics600
-python run_logging.py perceiver/word_piece_sentence_prediction
-python run_logging.py perceiver/word_piece_raw_sentence_prediction
 python run_logging.py perceiver/wordpiece_pretrain
 python run_logging.py resnet_imagenet_pruning
 python run_logging.py mobilenet_imagenet_pruning
